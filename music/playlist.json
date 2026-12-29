@@ -1,0 +1,4 @@
+{
+  "instructions": "Opcional: coloca tus archivos .mp3 reales de BLACKPINK dentro de public/music/ y agrégalos en 'tracks' abajo para que suenen automáticamente en la consola y en Netlify.",
+  "tracks": []
+}

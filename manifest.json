@@ -1,0 +1,17 @@
+{
+  "name": "VALJISOO & HERBIEHG STATION",
+  "short_name": "V&H Station",
+  "description": "Consola de videojuegos online multijugador 2P de BLACKPINK",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07040d",
+  "theme_color": "#ff2e88",
+  "icons": [
+    {
+      "src": "./characters/jennie-portrait.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
